@@ -209,8 +209,12 @@ def reports_menu():
             overall_report()
         elif choice == "8":
             save_data()
+            print("All records saved.")
         elif choice == "9":
             load_data()
+            print("All records loaded.")
+            save_data()
+        
         elif choice == "0":
             save_data()
             break
