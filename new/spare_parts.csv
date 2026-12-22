@@ -1,1 +1,7 @@
 part_id,part_name,unit_price,quantity,reorder_level
+P001,Mobile Battery,900,8,3
+P002,Mobile Screen,3500,2,3
+P003,Laptop Keyboard,1500,5,2
+P004,Laptop SSD 512GB,3200,4,2
+P005,Tablet Charging Port,600,1,2
+P006,Microwave Magnetron,1800,3,1
