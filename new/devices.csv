@@ -1,2 +1,11 @@
 device_id,customer_id,device_type,brand,model,serial_number,purchase_date
-1,1,mobile,hp,35,322,12-02-2025
+D1,1,Laptop,HP,Pavilion 15,HP2024001,2024-01-15
+D2,2,Smartphone,Samsung,Galaxy S23,SAM2024002,2024-03-20
+D3,3,Laptop,Dell,Inspiron 15,DEL2024003,2023-11-10
+D4,4,Smartphone,Apple,iPhone 14,APP2024004,2024-02-05
+D5,5,Tablet,Apple,iPad 10th Gen,APP2024005,2023-08-12
+D6,1,Smartphone,OnePlus,OnePlus 11,ONE2024006,2024-04-18
+D7,6,Laptop,Lenovo,IdeaPad Slim 5,LEN2024007,2023-12-22
+D8,7,Smartphone,Google,Pixel 8,GOO2024008,2024-05-14
+D9,8,Printer,Canon,Pixma G3010,CAN2024009,2023-09-30
+D10,3,Laptop,ASUS,Vivobook 15,ASU2024010,2024-06-11
