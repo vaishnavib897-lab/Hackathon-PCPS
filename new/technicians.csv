@@ -1,3 +1,6 @@
 technician_id,name,specialization,contact,availability
-1,abcsd,mobile,39832948982,Not Available
-2,avcd,laptop,212133422323,Available
+technician_id,name,specialization,contact,availability
+T001,Ravi Kumar,Mobile,9000000011,Available
+T002,Priya Menon,Laptop,9000000012,Available
+T003,Imran Ali,Tablet,9000000013,Available
+T004,Meena Iyer,Appliance,9000000014,Available
