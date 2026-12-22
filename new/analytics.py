@@ -117,13 +117,13 @@ class Analytics:
     def common(self):
         reqs = self.requests.values()
         faults = count([r["fault_description"].strip().lower() for r in reqs])
-        types = count([self.device(r)["type"] for r in reqs])
+        types = count([self.device(r)["device_type"] for r in reqs])
         return {"Faults": ranked(faults)[:3],          # [:3] = first three
                 "Categories": ranked(types)[:3]}
 
     # C3: average days from reported to completed, per device type
     def turnaround(self):
-        return self.group_average(lambda r: self.device(r)["type"],
+        return self.group_average(lambda r: self.device(r)["device_type"],
                                   lambda r: days(r["reported_date"], r["completed_date"]))
 
     # C4: most completed repairs
@@ -155,7 +155,7 @@ class Analytics:
     # C7: average cost per device type and brand
     def repair_cost(self):
         return self.group_average(
-            lambda r: f'{self.device(r)["type"]} / {self.device(r)["brand"]}',
+            lambda r: f'{self.device(r)["device_type"]} / {self.device(r)["brand"]}',
             lambda r: r.get("labour_charge", 0) + self.parts_cost(r))
 
     # C8: IDs of late requests
