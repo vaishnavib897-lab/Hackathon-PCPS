@@ -1,3 +1,278 @@
 {
-    "requests": []
+    "requests": [
+        {
+            "service_id": "S001",
+            "device_id": "D001",
+            "reported_date": "2026-11-02",
+            "fault_description": "Battery drain",
+            "priority": "Medium",
+            "status": "Delivered",
+            "diagnosis": "Battery drain confirmed",
+            "estimated_cost": 1300.0,
+            "technician_id": "T001",
+            "expected_date": "2026-11-06",
+            "approval": "Approved",
+            "parts_used": [
+                {
+                    "part_id": "P001",
+                    "part_name": "Mobile Battery",
+                    "quantity": 1,
+                    "unit_price": 900.0,
+                    "cost": 900.0
+                }
+            ],
+            "history": [
+                "Received",
+                "Diagnosed",
+                "Completed",
+                "Delivered"
+            ],
+            "completed_date": "2026-11-05",
+            "labour_charge": 400.0,
+            "parts_cost": 900.0,
+            "tax": 234.0,
+            "final_bill": 1534.0,
+            "bill_created": true
+        },
+        {
+            "service_id": "S002",
+            "device_id": "D002",
+            "reported_date": "2026-11-10",
+            "fault_description": "Keyboard not working",
+            "priority": "Low",
+            "status": "Completed",
+            "diagnosis": "Keyboard not working confirmed",
+            "estimated_cost": 2000.0,
+            "technician_id": "T002",
+            "expected_date": "2026-11-15",
+            "approval": "Approved",
+            "parts_used": [
+                {
+                    "part_id": "P003",
+                    "part_name": "Laptop Keyboard",
+                    "quantity": 1,
+                    "unit_price": 1500.0,
+                    "cost": 1500.0
+                }
+            ],
+            "history": [
+                "Received",
+                "Diagnosed",
+                "Completed"
+            ],
+            "completed_date": "2026-11-18",
+            "labour_charge": 500.0,
+            "parts_cost": 1500.0,
+            "tax": 360.0,
+            "final_bill": 2360.0,
+            "bill_created": true
+        },
+        {
+            "service_id": "S003",
+            "device_id": "D006",
+            "reported_date": "2026-11-20",
+            "fault_description": "Broken screen",
+            "priority": "High",
+            "status": "Delivered",
+            "diagnosis": "Broken screen confirmed",
+            "estimated_cost": 4200.0,
+            "technician_id": "T001",
+            "expected_date": "2026-11-23",
+            "approval": "Approved",
+            "parts_used": [
+                {
+                    "part_id": "P002",
+                    "part_name": "Mobile Screen",
+                    "quantity": 1,
+                    "unit_price": 3500.0,
+                    "cost": 3500.0
+                }
+            ],
+            "history": [
+                "Received",
+                "Diagnosed",
+                "Completed",
+                "Delivered"
+            ],
+            "completed_date": "2026-11-22",
+            "labour_charge": 700.0,
+            "parts_cost": 3500.0,
+            "tax": 756.0,
+            "final_bill": 4956.0,
+            "bill_created": true
+        },
+        {
+            "service_id": "S004",
+            "device_id": "D001",
+            "reported_date": "2026-12-01",
+            "fault_description": "Battery drain",
+            "priority": "High",
+            "status": "Reopened",
+            "diagnosis": "Battery drain confirmed",
+            "estimated_cost": 1200.0,
+            "technician_id": "T001",
+            "expected_date": "2026-12-08",
+            "approval": "Approved",
+            "parts_used": [
+                {
+                    "part_id": "P001",
+                    "part_name": "Mobile Battery",
+                    "quantity": 1,
+                    "unit_price": 900.0,
+                    "cost": 900.0
+                }
+            ],
+            "history": [
+                "Received",
+                "Diagnosed",
+                "Completed",
+                "Reopened"
+            ],
+            "completed_date": "",
+            "labour_charge": 0.0,
+            "parts_cost": 900.0,
+            "tax": 0.0,
+            "final_bill": 0.0,
+            "bill_created": false
+        },
+        {
+            "service_id": "S005",
+            "device_id": "D003",
+            "reported_date": "2026-12-05",
+            "fault_description": "Slow performance",
+            "priority": "Medium",
+            "status": "In Progress",
+            "diagnosis": "Slow performance confirmed",
+            "estimated_cost": 3800.0,
+            "technician_id": "T002",
+            "expected_date": "2026-12-28",
+            "approval": "Approved",
+            "parts_used": [
+                {
+                    "part_id": "P004",
+                    "part_name": "Laptop SSD 512GB",
+                    "quantity": 1,
+                    "unit_price": 3200.0,
+                    "cost": 3200.0
+                }
+            ],
+            "history": [
+                "Received",
+                "Diagnosed",
+                "In Progress"
+            ],
+            "completed_date": "",
+            "labour_charge": 0.0,
+            "parts_cost": 3200.0,
+            "tax": 0.0,
+            "final_bill": 0.0,
+            "bill_created": false
+        },
+        {
+            "service_id": "S006",
+            "device_id": "D004",
+            "reported_date": "2026-12-08",
+            "fault_description": "Charging problem",
+            "priority": "High",
+            "status": "Awaiting Parts",
+            "diagnosis": "Charging problem confirmed",
+            "estimated_cost": 400.0,
+            "technician_id": "T003",
+            "expected_date": "2026-12-15",
+            "approval": "Approved",
+            "parts_used": [],
+            "history": [
+                "Received",
+                "Diagnosed",
+                "Awaiting Parts"
+            ],
+            "completed_date": "",
+            "labour_charge": 0.0,
+            "parts_cost": 0,
+            "tax": 0.0,
+            "final_bill": 0.0,
+            "bill_created": false
+        },
+        {
+            "service_id": "S007",
+            "device_id": "D005",
+            "reported_date": "2026-12-12",
+            "fault_description": "Not heating",
+            "priority": "Low",
+            "status": "Completed",
+            "diagnosis": "Not heating confirmed",
+            "estimated_cost": 2600.0,
+            "technician_id": "T004",
+            "expected_date": "2026-12-20",
+            "approval": "Approved",
+            "parts_used": [
+                {
+                    "part_id": "P006",
+                    "part_name": "Microwave Magnetron",
+                    "quantity": 1,
+                    "unit_price": 1800.0,
+                    "cost": 1800.0
+                }
+            ],
+            "history": [
+                "Received",
+                "Diagnosed",
+                "Completed"
+            ],
+            "completed_date": "2026-12-18",
+            "labour_charge": 800.0,
+            "parts_cost": 1800.0,
+            "tax": 468.0,
+            "final_bill": 3068.0,
+            "bill_created": true
+        },
+        {
+            "service_id": "S008",
+            "device_id": "D006",
+            "reported_date": "2026-12-18",
+            "fault_description": "Charging problem",
+            "priority": "Low",
+            "status": "Received",
+            "diagnosis": "",
+            "estimated_cost": 0.0,
+            "technician_id": "",
+            "expected_date": "",
+            "approval": "Pending",
+            "parts_used": [],
+            "history": [
+                "Received"
+            ],
+            "completed_date": "",
+            "labour_charge": 0.0,
+            "parts_cost": 0,
+            "tax": 0.0,
+            "final_bill": 0.0,
+            "bill_created": false
+        },
+        {
+            "service_id": "S009",
+            "device_id": "D003",
+            "reported_date": "2026-12-03",
+            "fault_description": "Broken screen",
+            "priority": "Low",
+            "status": "Cancelled",
+            "diagnosis": "Broken screen confirmed",
+            "estimated_cost": 4000.0,
+            "technician_id": "T002",
+            "expected_date": "2026-12-12",
+            "approval": "Rejected",
+            "parts_used": [],
+            "history": [
+                "Received",
+                "Diagnosed",
+                "Cancelled"
+            ],
+            "completed_date": "",
+            "labour_charge": 0.0,
+            "parts_cost": 0,
+            "tax": 0.0,
+            "final_bill": 0.0,
+            "bill_created": false
+        }
+    ]
 }
