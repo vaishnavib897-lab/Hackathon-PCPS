@@ -1,3 +1,12 @@
 customer_id,name,contact,email,address
-1,abc,29829739729,dbdb@gmail.com,abc layout blr
-2,def,23233121324,dkcsk,ckskjk
+customer_id,name,contact,email,address
+1,Aarav Sharma,9876543210,aarav.sharma@gmail.com,MG Road Indiranagar blr
+2,Priya Nair,9876543211,priya.nair@gmail.com,4th Block Koramangala blr
+3,Rohan Kulkarni,9876543212,rohan.k@gmail.com,Banashankari 2nd Stage blr
+4,Ananya Iyer,9876543213,ananya.iyer@gmail.com,Jayanagar 3rd Block blr
+5,Vikram Desai,9876543214,vikram.desai@gmail.com,Whitefield Main Rd blr
+6,Sneha Reddy,9876543215,sneha.reddy@gmail.com,HSR Layout Sector 2 blr
+7,Karthik Shetty,9876543216,karthik.shetty@gmail.com,Malleswaram 8th Cross blr
+8,Meera Joshi,9876543217,meera.joshi@gmail.com,Hebbal Kempapura blr
+9,Aditya Verma,9876543218,aditya.verma@gmail.com,JP Nagar 6th Phase blr
+10,Kavya Menon,9876543219,kavya.menon@gmail.com,Electronic City Phase 1 blr
